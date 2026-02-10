@@ -1,2 +1,2 @@
-# SignalHive
-SignalHive collets large scale of data Reddit discussion data and transform into a structured market insights. By tracking ticker mentions, sentiment changes and overall engagement velocity across finance subreddits, the platform helps traders and researchers to find patters and detect early opportunities
+# SafeTrade
+This app is a stock risk analyzer that helps users understand how risky their investments are. It looks at market data and price changes to show possible losses and gains. The app is easy to use and is helpful for both new and experienced investors. By using this app, users can make better decisions and avoid high risk when trading stocks.
