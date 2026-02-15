@@ -1,0 +1,6 @@
+psycopg2
+json
+threading
+queue
+sys
+requests
